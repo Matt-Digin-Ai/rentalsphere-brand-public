@@ -1,10 +1,10 @@
 {
   "_meta": {
     "purpose": "Single source of truth for Fundi course answers. Generated from the live catalogue, do not hand-edit.",
-    "generated": "2026-12-24",
+    "generated": "2026-12-25",
     "source": "rentalsphere.co.za WooCommerce Store API",
     "currency": "ZAR",
-    "count": 29,
+    "count": 28,
     "note": "Course codes get reused for new courses, so match on url or id, never on code alone."
   },
   "courses": [
@@ -222,19 +222,6 @@
       ],
       "short_description": "Gain mastery over the Rental Housing Act! This course, ideal for rental agents, support staff, landlords, and property investors, covers legal rights, fair practices, inspections, deposit handling and lease essentials,equipping you to manage properties with full compliance. 📘💼",
       "id": 37215
-    },
-    {
-      "code": "RS204",
-      "title": "RS204 - FICA ESSENTIALS for Residential Rental Pros",
-      "price": 0,
-      "free": true,
-      "url": "https://rentalsphere.co.za/product/rs204-fica-essentials-for-residential-rental-pros-20231026/",
-      "categories": [
-        "Level 2 (Beginners)",
-        "On-Demand Training"
-      ],
-      "short_description": "The FICA ESSENTIALS that EVERY residential rental professional NEEDS to know! **Certificate of Completion issued on Completion**",
-      "id": 39655
     },
     {
       "code": "RS206",
